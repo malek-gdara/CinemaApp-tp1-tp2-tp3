@@ -1,0 +1,26 @@
+# Dossiers de compilation .NET
+bin/
+obj/
+out/
+
+# Fichiers IDE (VS Code, Visual Studio, Rider)
+.vscode/
+.vs/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+
+# Configuration locale & secrets
+appsettings.Development.json
+appsettings.Local.json
+.env
+secrets.json
+
+# Fichiers temporaires système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
